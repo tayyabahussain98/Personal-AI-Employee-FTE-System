@@ -1,0 +1,28 @@
+{
+  "apps": [
+    {
+      "name": "odoo-mcp",
+      "script": "odoo_mcp_server.py",
+      "cwd": "/path/to/your/project/.claude/skills/odoo-mcp/scripts",
+      "interpreter": "python3",
+      "autorestart": true,
+      "watch": false,
+      "max_restarts": 5,
+      "restart_delay": 5000,
+      "error_file": "/tmp/odoo-mcp-error.log",
+      "out_file": "/tmp/odoo-mcp-out.log",
+      "log_file": "/tmp/odoo-mcp.log",
+      "time": true,
+      "env": {
+        "PYTHONPATH": "/path/to/your/project/.claude/skills/odoo-mcp/scripts",
+        "ODOO_URL": "${ODOO_URL}",
+        "ODOO_DB": "${ODOO_DB}",
+        "ODOO_USERNAME": "${ODOO_USERNAME}",
+        "ODOO_PASSWORD": "${ODOO_PASSWORD}",
+        "LOG_LEVEL": "INFO"
+      },
+      "instances": 1,
+      "max_memory_restart": "500M"
+    }
+  ]
+}

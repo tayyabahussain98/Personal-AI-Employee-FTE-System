@@ -1,0 +1,51 @@
+# Environment variables and credentials
+.env
+*.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+ENV/
+
+# Credentials and tokens
+credentials.json
+.linkedin_api_credentials.json
+.gmail_mcp_token.pickle
+*_credentials.json
+*_token.pickle
+*.token
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Odoo specific
+odoo_mcp_config.json
+odoo_mcp_pm2.json
+
+# Session data
+*_session/
+*.session
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/

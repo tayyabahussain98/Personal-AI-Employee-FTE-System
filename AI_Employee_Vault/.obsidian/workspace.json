@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "80ee3b55bf6f8267",
+    "type": "split",
+    "children": [
+      {
+        "id": "46077e28b4436eea",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c38a9da6a922e3e0",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "14040e1b243710f1",
+    "type": "split",
+    "children": [
+      {
+        "id": "2ecd06e96bdb36e4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7c6eda8737f44fca",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "87ac413d32395855",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "aac5eceec74bf9b6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7bb7f46085ff5706",
+    "type": "split",
+    "children": [
+      {
+        "id": "d3e916e094a69b6c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "87caa1f7566e1286",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Dashboard.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Dashboard"
+            }
+          },
+          {
+            "id": "090d5014d8de4fd4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Dashboard.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Dashboard"
+            }
+          },
+          {
+            "id": "40d6b8ed6ff69f64",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "c8525ea69f8501ab",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c5e5ce511d5c3c8d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Dashboard.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Dashboard"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c38a9da6a922e3e0",
+  "lastOpenFiles": [
+    "Briefings/Monday_Briefing_2026-05-02.md",
+    "Dashboard.md",
+    "Plans/PAYMENT_Invoice_999_Plan.md",
+    "Plans/PAYMENT_Invoice_99_Plan.md",
+    "Plans/LINKEDIN_POSTS_Missing_Content_Plan.md",
+    "Plans/LINKEDIN_POST_20260318_121855_Plan.md",
+    "Plans/EMAIL_19cfcdd512caa9db_Plan.md",
+    "Company_Handbook.md",
+    "Done/20260426_225359_task1.md",
+    "In_Progress/task1.md",
+    "Needs_Action/task1.md",
+    "Logs/watcher_2026-04-26.log",
+    "Invoices",
+    "Logs/Invoices",
+    "Inbox/Invoices",
+    "Logs/payment_request_invoice_99.md",
+    "Done/FILE_payment_requests.txt",
+    "Done/FILE_payment_requests.md",
+    "Rejected/PAYMENT_Invoice_99.md",
+    "Pending_Approval/PAYMENT_Invoice_99.md",
+    "Needs_Action/FILE_payment_requests.md",
+    "Needs_Action/FILE_payment_requests.txt",
+    "Needs_Action/FILE_payment_requests_1.md",
+    "Inbox/payment_requests.txt",
+    "Needs_Action/FILE_payment_request.md",
+    "Needs_Action/FILE_payment_request.txt",
+    "Inbox/payment_request.txt",
+    "Done/FILE_payment_request.txt",
+    "Done/FILE_payment_request.md",
+    "Approved/PAYMENT_Invoice_999.md",
+    "Pending_Approval/PAYMENT_Invoice_999.md",
+    "Done/FILE_dashboard_test.md",
+    "Plans/Plan_dashboard_test.md",
+    "Needs_Action/FILE_dashboard_test.md",
+    "Plans/Payment_Request_Plan.md",
+    "Approved/PAYMENT_JohnDoe_250.md"
+  ]
+}

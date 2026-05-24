@@ -1,0 +1,21 @@
+{
+  "server": {
+    "name": "odoo-mcp",
+    "version": "1.0.0"
+  },
+  "odoo": {
+    "url": "${ODOO_URL}",
+    "database": "${ODOO_DB}",
+    "username": "${ODOO_USERNAME}",
+    "password": "${ODOO_PASSWORD}"
+  },
+  "security": {
+    "require_approval": true,
+    "max_amount": 1000,
+    "allowed_operations": ["create", "read", "update"]
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "odoo_mcp.log"
+  }
+}

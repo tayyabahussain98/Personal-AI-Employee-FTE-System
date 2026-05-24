@@ -1,0 +1,25 @@
+{
+  "vault_path": "./AI_Employee_Vault",
+  "check_interval": 1800,
+  "post_schedule": "10:00",
+  "timezone": "UTC",
+  "auto_generate": true,
+  "require_approval": true,
+  "monitor_mentions": false,
+  "monitor_keywords": [
+    "AI automation",
+    "business automation",
+    "digital employee",
+    "AI assistant"
+  ],
+  "hashtags": [
+    "AI",
+    "Automation",
+    "Business",
+    "Tech",
+    "Productivity"
+  ],
+  "max_tweets_per_day": 10,
+  "reply_to_mentions": false,
+  "track_engagement": true
+}

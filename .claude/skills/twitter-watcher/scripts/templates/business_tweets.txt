@@ -1,0 +1,214 @@
+# Business Tweet Templates for AI Employee
+
+## Monday - Motivation + Business Tip
+🚀 Start your week strong!
+
+Automate repetitive tasks and focus on what matters - growing your business.
+
+Our AI Employee handles emails, invoices, and social media 24/7.
+
+#MondayMotivation #AI #Automation #Business
+
+---
+
+## Tuesday - Product Feature
+💡 Did you know?
+
+Our AI Employee can create invoices in Odoo automatically when payment requests arrive via email or WhatsApp.
+
+No manual data entry. No delays. Just results.
+
+#ProductivityHack #AI #Automation
+
+---
+
+## Wednesday - Client Success Story
+🎉 Client Success Story
+
+One of our clients saved 15 hours/week by automating their invoice processing and email responses.
+
+That's 60 hours/month to focus on growth!
+
+#ClientSuccess #Automation #BusinessGrowth
+
+---
+
+## Thursday - Industry Insight
+📊 Industry Insight
+
+85-90% cost savings when replacing manual tasks with AI automation.
+
+Digital FTEs work 8,760 hours/year vs human's 2,000 hours.
+
+The future of work is here.
+
+#FutureOfWork #AI #DigitalTransformation
+
+---
+
+## Friday - Weekend Prep
+🎯 Wrapping up the week?
+
+Let your AI Employee handle the weekend monitoring while you recharge.
+
+24/7 operation. Zero overtime costs.
+
+Have a great weekend! 🌟
+
+#FridayFeeling #WorkLifeBalance #Automation
+
+---
+
+## Product Announcement
+🚀 Exciting News!
+
+We're launching our AI Employee service - your autonomous business assistant that works 24/7.
+
+✅ Email & WhatsApp monitoring
+✅ Invoice automation
+✅ Social media management
+✅ CEO briefings
+
+DM for early access!
+
+#AI #Automation #ProductLaunch
+
+---
+
+## Quick Tip
+💡 Quick Tip:
+
+Automate your invoice creation process:
+1. Client sends payment request
+2. AI extracts details
+3. Invoice created in Odoo
+4. You approve & send
+
+Save hours every week!
+
+#ProductivityTip #Automation #Business
+
+---
+
+## Engagement Question
+🤔 Question for business owners:
+
+What's the most time-consuming task in your daily workflow?
+
+Drop a comment below! We might have an automation solution for you.
+
+#BusinessOwners #Automation #Productivity
+
+---
+
+## Thread Starter
+🧵 Thread: How we built an AI Employee that works 24/7
+
+1/ The problem: Business owners spend hours on repetitive tasks - emails, invoices, social media.
+
+2/ The solution: An autonomous AI agent that monitors, processes, and acts on your behalf.
+
+3/ The tech: Claude Code for reasoning, Obsidian for memory, MCP servers for actions.
+
+4/ The result: 85-90% cost savings, 24/7 operation, human-in-the-loop for safety.
+
+5/ Want to build your own? Check out our open-source guide! 🚀
+
+#AI #Automation #OpenSource
+
+---
+
+## Behind the Scenes
+👨‍💻 Behind the scenes:
+
+Our AI Employee uses:
+- Claude Code for intelligent reasoning
+- Obsidian for knowledge management
+- Python watchers for monitoring
+- MCP servers for external actions
+
+Local-first. Privacy-focused. Always learning.
+
+#TechStack #AI #Development
+
+---
+
+## Customer Testimonial
+⭐ "Game changer for my business!"
+
+"The AI Employee handles my email triage, creates invoices, and even drafts LinkedIn posts. I've reclaimed 20+ hours per week."
+
+- Sarah, Small Business Owner
+
+#Testimonial #CustomerSuccess #Automation
+
+---
+
+## Stat of the Day
+📈 Stat of the Day:
+
+A Digital FTE costs $500-2,000/month vs $4,000-8,000/month for a human FTE.
+
+Same output. 90% less cost. 4x more availability.
+
+The ROI is undeniable.
+
+#BusinessMetrics #ROI #Automation
+
+---
+
+## Weekend Insight
+🌅 Weekend Insight:
+
+While you're enjoying your weekend, your AI Employee is:
+- Monitoring emails
+- Tracking social mentions
+- Processing urgent requests
+- Preparing Monday's briefing
+
+Work smarter, not harder.
+
+#WeekendVibes #Automation #SmartBusiness
+
+---
+
+## Call to Action
+🎯 Ready to automate your business?
+
+Our AI Employee can:
+✅ Save 15-20 hours/week
+✅ Reduce costs by 85-90%
+✅ Work 24/7 without breaks
+✅ Scale instantly
+
+DM us "AUTOMATE" to get started!
+
+#BusinessAutomation #AI #GetStarted
+
+---
+
+## Educational Content
+📚 What is a Digital FTE?
+
+A Digital FTE (Full-Time Equivalent) is an AI agent that works like a human employee but:
+- Works 168 hours/week (24/7)
+- Costs 75-90% less
+- Never takes vacation
+- Scales instantly
+
+The future of hiring is here.
+
+#DigitalFTE #FutureOfWork #AI
+
+---
+
+## Problem/Solution
+❌ Problem: Spending hours on repetitive tasks
+
+✅ Solution: AI Employee automation
+
+Result: More time for strategy, growth, and what you love doing.
+
+Stop working IN your business. Start working ON your business.
+
+#BusinessGrowth #Automation #Productivity

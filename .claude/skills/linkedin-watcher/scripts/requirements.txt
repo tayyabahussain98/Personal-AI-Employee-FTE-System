@@ -1,0 +1,7 @@
+# LinkedIn Watcher Dependencies
+
+# Playwright for browser automation
+playwright>=1.40.0
+
+# Install browser after pip install:
+# python -m playwright install chromium

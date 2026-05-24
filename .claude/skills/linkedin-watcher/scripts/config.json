@@ -1,0 +1,18 @@
+{
+  "vault_path": "./AI_Employee_Vault",
+  "check_interval": 3600,
+  "post_schedule": "09:00",
+  "timezone": "UTC",
+  "auto_generate": true,
+  "require_approval": false,
+  "max_retries": 3,
+  "retry_delay": 5,
+  "post_delay": 10,
+  "hashtags": ["AI", "Automation", "Business", "Productivity", "Innovation"],
+  "session_path": "~/.linkedin_session",
+  "comments": {
+    "max_retries": "Number of retry attempts for failed posts",
+    "retry_delay": "Seconds to wait between retries",
+    "post_delay": "Seconds to wait between multiple posts (rate limit protection)"
+  }
+}
